@@ -1,4 +1,4 @@
-httpsttpsEXTM3U url-tvg="https://iptvx.one/EPG" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}"
+#EXTM3U url-tvg="https://iptvx.one/EPG" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}"
 
 
 #EXTINF:-1 group-title="ViP" tvg-id="pervy-pl2" tvg-name="Первый канал (+2)",Первый канал (+2)
@@ -16,9 +16,9 @@ https://s45177.cdn.ngenix.net/hls/CH_R03_NTV/variant.m3u8
 #EXTINF:-1 group-title="ViP" tvg-id="match-tv" tvg-name="Матч ТВ (+2)",Матч ТВ (+2)
 #EXTVLCOPT:http-user-agent=HlsWinkPlayer
 https://s45177.cdn.ngenix.net/hls/CH_R02_ROSSIA2/variant.m3u8
-#EXTINF:-1 group-title="ViP" tvg-id="kultura-pl2" tvg-name="Россия К (+2)",Россия К (+2)
+#EXTINF:-1 group-title="Уфа" tvg-id="bashkortostan24",Башкортостан 24 (Башкортостан)
 #EXTVLCOPT:http-user-agent=HlsWinkPlayer
-https://s45177.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+https://s45177.cdn.ngenix.net/hls/CH_R02_BASHKORTOSTAN24/variant.m3u8
 #EXTINF:-1 tvg-logo="https://i128.fastpic.org/big/2026/0802/ef/2a5edcd23db6972644aa4256bc905def.png" group-title="ViP" tvg-id="rossia-24" tvg-name="Россия 24",Россия 24 (Уфа)
 #EXTVLCOPT:http-user-agent=HlsWinkPlayer
 https://s45177.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
@@ -80,6 +80,9 @@ https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R03_NTV/variant.m3u8
 #EXTINF:-1 group-title="ViP" tvg-id="rentv",РЕН ТВ
 #EXTVLCOPT:http-useHlsWinkPlayernkPlayer
 https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_RENTV_SPBR/variant.m3u8
+#EXTINF:-1 group-title="ViP" tvg-id="kultura-pl2" tvg-name="Россия К (+2)",Россия К (+2)
+#EXTVLCOPT:http-user-agent=HlsWinkPlayer
+https://s45177.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
 #EXTINF:-1 tvg-id="spas-pl2" group-title="ViP",Спас (+2)
 #EXTVLCOPT:http-user-agent=HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_SPAS_2/variant.m3u8
@@ -94,8 +97,6 @@ https://s45177.cdn.ngenix.net/hls/CH_R01_TNT/variant.m3u8
 https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R01_TNT/variant.m3u8
 
 
-#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="нтв сериалы балабол" tvg-logo="https://cdn2-static.ntv.ru/home/schedule/2025/20251021/balabol_vse_vert.jpg" group-title="КИНО",НТВ Сериалы Балабол
-https://cdn-dvr.ntv.ru/Balabol/tracks-v2a1/rewind-240.ts.m3u8
 
 
 #EXTINF:-1 tvg-id="3357" tvg-name="мосфильм. золотая коллекция" tvg-logo="http://epg.one/img/3357.png" group-title="ViP" audio-track="rus", Мосфильм. Золотая коллекция
@@ -2418,3 +2419,8 @@ http://hoktastream1.webcamera.pl/tv_cam_781381/tv_cam_781381.stream/chunks.m3u8
 http://dmi3y-tv.online/hls/CH_ZHIVAYA_PRIRODA.m3u8
 #EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",НАША СИБИРЬ HD
 http://dmi3y-tv.online/hls/CH_NASHA_SIBIRHD.m3u8
+
+
+
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="нтв сериалы балабол" tvg-logo="https://cdn2-static.ntv.ru/home/schedule/2025/20251021/balabol_vse_vert.jpg" group-title="КИНО",НТВ Сериалы Балабол
+https://cdn-dvr.ntv.ru/Balabol/tracks-v2a1/rewind-240.ts.m3u8
