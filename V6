@@ -13,7 +13,7 @@ https://s45177.cdn.ngenix.net/hls/CH_R02_STS/variant.m3u8
 #EXTINF:-1 group-title="ViP" tvg-id="ntv-pl2" tvg-name="НТВ (+2)",НТВ (+2)
 #EXTVLCOPT:http-user-agent=HlsWinkPlayer
 https://s45177.cdn.ngenix.net/hls/CH_R03_NTV/variant.m3u8
-#EXTINF:-1 group-title="ViP" tvg-id="match-tv" tvg-name="Матч ТВ",Матч ТВ (+2)
+#EXTINF:-1 tvg-name="Матч ТВ" tvg-logo="https://i129.fastpic.org/big/2026/1221/71/a791f9e34d5517857732fcea0a813c71.png" group-title="ViP" tvg-id="match-tv",Матч ТВ (+2)
 #EXTVLCOPT:http-user-agent=HlsWinkPlayer
 https://s45177.cdn.ngenix.net/hls/CH_R02_ROSSIA2/variant.m3u8
 #EXTINF:-1 tvg-name="Башкортостан 24" group-title="Уфа" tvg-id="bashkortostan24",Башкортостан 24 (Уфа)
