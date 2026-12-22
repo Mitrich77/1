@@ -2427,5 +2427,6 @@ https://cdn-dvr.ntv.ru/Balabol/tracks-v2a1/rewind-240.ts.m3u8
 
 
 
-#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="http://www.hist.msu.ru/pictures/partners/rsputnik.jpg" group-title="Новости",Радио Sputnik
-https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8#2
+#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="http://www.hist.msu.ru/pictures/partners/rsputnik.jpg" group-title="Новости",Радио Sputnik2
+#EXT-X-STREAM-INF:BANDWIDTH=1160000,AVERAGE-BANDWIDTH=930000,RESOLUTION=640x360,CODECS="avc1.42c01e,mp4a.40.2",FRAME-RATE=25,CLOSED-CAPTIONS=NONE
+tracks-v4a1/mono.ts.m3u8?hls_proxy_host=5a1d3b5f5754e92f17cc47f3adee28f3
