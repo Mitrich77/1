@@ -2448,3 +2448,24 @@ https://live-rian.cdnvideo.ru/rian/rus-radio/tracks-v3a1/mono.ts.m3u8?hls_proxy_
 https://live-rian.cdnvideo.ru/rian/rus-radio/tracks-v2a1/mono.ts.m3u8?hls_proxy_host=5a1d3b5f5754e92f17cc47f3adee28f3
 #EXTINF:-1 tvg-name="Спутник" tvg-id="no_epg_radio" tvg-logo="http://www.hist.msu.ru/pictures/partners/rsputnik.jpg" group-title="Новости",Радио Sputnik (1080p)
 https://live-rian.cdnvideo.ru/rian/rus-radio/tracks-v1a1/mono.ts.m3u8?hls_proxy_host=5a1d3b5f5754e92f17cc47f3adee28f3
+
+
+
+
+#EXTINF:-1 tvg-name="Радио Sputnik" tvg-id="no_epg_radio" tvg-logo="http://www.hist.msu.ru/pictures/partners/rsputnik.jpg" group-title="Новости",Радио Sputnik (360p)
+https://live-rian.cdnvideo.ru/rian/rus-radio/tracks-v4a1/mono.ts.m3u8?hls_proxy_host=5a1d3b5f5754e92f17cc47f3adee28f3#2
+#EXTINF:-1 tvg-name="Радио Спутник" tvg-id="no_epg_radio" tvg-logo="http://www.hist.msu.ru/pictures/partners/rsputnik.jpg" group-title="Новости",Радио Sputnik (480p)
+https://live-rian.cdnvideo.ru/rian/rus-radio/tracks-v3a1/mono.ts.m3u8?hls_proxy_host=5a1d3b5f5754e92f17cc47f3adee28f3#2
+#EXTINF:-1 tvg-name="Sputnik" tvg-id="no_epg_radio" tvg-logo="http://www.hist.msu.ru/pictures/partners/rsputnik.jpg" group-title="Новости",Радио Sputnik (720p)
+https://live-rian.cdnvideo.ru/rian/rus-radio/tracks-v2a1/mono.ts.m3u8?hls_proxy_host=5a1d3b5f5754e92f17cc47f3adee28f3#2
+#EXTINF:-1 tvg-name="Спутник" tvg-id="no_epg_radio" tvg-logo="http://www.hist.msu.ru/pictures/partners/rsputnik.jpg" group-title="Новости",Радио Sputnik (1080p)
+https://live-rian.cdnvideo.ru/rian/rus-radio/tracks-v1a1/mono.ts.m3u8?hls_proxy_host=5a1d3b5f5754e92f17cc47f3adee28f3#2
+
+
+
+
+#EXTINF:-1 tvg-id="no_epg_news" tvg-logo="https://i127.fastpic.org/big/2026/0612/a1/76741983ed6e5664acae41ca60067ea1.png" group-title="Новости",ТАСС
+https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream/chunklist.m3u8#2
+
+#EXTINF:-1 tvg-id="no_epg_news" tvg-logo="https://i127.fastpic.org/big/2026/0612/a1/76741983ed6e5664acae41ca60067ea1.png" group-title="Новости",тасс
+https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream/playlist.m3u8no.ts.m3u8#2
